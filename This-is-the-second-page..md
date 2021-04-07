@@ -1,5 +1,9 @@
-A quick brown fox jumps over the lazy dog
+[Adding or editing wiki pages](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages)
 
-a quick brown fox jumps over the lazy dog
+Creating a footer or sidebar for your wiki"
 
-a quick brown fox jumps over the lazy dog
+Editing wiki content
+
+Viewing a wiki's history of changes"
+
+Searching wikis"
